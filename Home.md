@@ -9,5 +9,7 @@ Questa è l'architettura generale del sistema disegnata nell'Open Fablab del 5 s
 
 ## Componenti SW
 [[GRBL]]
+Per testare GRBL con gli stepper abbiamo utilizzato Universal GCode Sender (UGS)
+[Github repo di UGS](https://github.com/winder/Universal-G-Code-Sender)
 
  
