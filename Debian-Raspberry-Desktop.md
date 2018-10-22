@@ -26,6 +26,7 @@ Seguire le instruzioni per lo strumento scelto.
 Dopo aver creato la chiavetta USB avviabile, configurare il BIOS del PC in modo che carichi il sistema operativo dalla chiavetta USB prima di caricare quello residente sull'HDD.
 
 Riavviando il PC dalla chiavetta USB, apparirà un menu di avvio come quello mostrato qui sotto, e deve essere scelta l'opzione “**Run without persistence**” che avvierà la live Debian Raspberry Desktop:
+
 <img src="https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/docs/images/RBDLiveStart.jpg" width=600>
 
 Questo è lo splash di avvio della Debian Raspberry Desktop live:
