@@ -19,7 +19,7 @@ A questo punto si hanno 3 opzioni:
 ### 2.1 Distribuzione Live
 Per mezzo di un installatore di immagini live, flashare l'immagine ISO scaricata come al punto 1. su una chiavetta USB pulita con almeno 4 GB di spazio.
 
-Uno strumento comune per flashare l'immagine live è [Unetbootin](https://unetbootin.github.io/) (for Linux, Windows and MacOS). Diverse alternative si possono trovare su https://en.wikipedia.org/wiki/List_of_tools_to_create_Live_USB_systems.
+Uno strumento comune per flashare l'immagine live è [Unetbootin](https://unetbootin.github.io/) (per Linux, Windows and MacOS). Diverse alternative si possono trovare su https://en.wikipedia.org/wiki/List_of_tools_to_create_Live_USB_systems.
 
 Seguire le instruzioni per lo strumento scelto.
 
