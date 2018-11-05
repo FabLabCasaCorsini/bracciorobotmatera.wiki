@@ -5,13 +5,17 @@ Questa è l'architettura generale del sistema disegnata nell'Open Fablab del 5 s
 
 <img src="https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/docs/images/Arch_dis_0509.jpg" width=500>
 
-## Componenti HW
+## Sezione Hardware
 
-## Ambiente di programmazione per Raspberry
+## Sezione Software
+
+[[Architettura Software]]
+
+### Ambiente di programmazione per Raspberry
 Per programmare e configurare i componenti software per la scheda Raspberry è possibile creare un ambiente di programmazione sul proprio PC anche senza avere con sé la Raspberry.
 Per far ciò si utilizza la [[Debian Raspberry Desktop]]
 
-## Componenti SW
+### Componenti SW
 [[GRBL]]
 
 Per testare GRBL con gli stepper abbiamo utilizzato Universal GCode Sender (UGS)
