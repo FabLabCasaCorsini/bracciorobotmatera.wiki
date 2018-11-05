@@ -7,7 +7,7 @@ I blocchi celesti sono quelli da sviluppare. I blocchi verdi sono quelli già di
 
 ## Descrizione generale dell'architettura
 
-Il sistema riceve i disegni da rappresentare sotto forma di file testuali contenenti istruzioni in GCode compatibile con i codici di GRBL.
+Il sistema riceve i disegni da rappresentare sotto forma di file testuali contenenti istruzioni in GCode compatibile con i codici di [[GRBL]]
 
 I file possono arrivare da due fonti:
 * Generati dall'**App Android** 
@@ -25,10 +25,6 @@ Sulla Raspberry Pi sono presenti 3 processi (daemon) principali:
 
 Le due schede Arduino si hanno due ruoli distinti:
 
-- **Arduino #1 "Picasso"** si occupa di controllare il disegno sulla superficie fluorescente utilizzando GRBL
+- **Arduino #1 "Picasso"** si occupa di controllare il disegno sulla superficie fluorescente utilizzando [[GRBL]]
 
 - **Arduino #2 "Taxi"** si occupa di controllare la posizione del robot attraverso il movimento delle ruote.
-
-
-
-
