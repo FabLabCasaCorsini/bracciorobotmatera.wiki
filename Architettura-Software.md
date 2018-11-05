@@ -1,5 +1,7 @@
 Questa figura dà una rappresentazione schematica dell'architettura del sistema Braccio Robotico Matera.
-Si tratta di una versione provvisoria, ancora da rivedere e confermare.
+_Si tratta di una versione provvisoria, ancora da rivedere e confermare._
+
+![Architettura software](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/docs/images/RPi-SW-Arch01.dia)
 
 I blocchi celesti sono quelli da sviluppare.
 
