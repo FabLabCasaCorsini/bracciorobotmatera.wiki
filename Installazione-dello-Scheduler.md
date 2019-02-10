@@ -1,6 +1,7 @@
 Lo Scheduler del sistema del Braccio Robotico è realizzato dalla [libreria Python Supervisor](http://supervisord.org/)
 
-Supervisor è uno strumento di gestione di processi ed attività come demoni (daemon) Linux che permette l'avvio, l'arresto, il monitoraggio dello stato e la schedulazione. Supervisor può essere controllato sia **da riga di comando** sulla console Linux, sia attraverso una **interfaccia web di tipo HTTP**.
+Supervisor è uno strumento di gestione di processi ed attività come demoni (daemon) Linux che permette l'avvio, l'arresto, il monitoraggio dello stato e la schedulazione. Supervisor può essere controllato sia **da riga di comando** sulla console Linux, sia attraverso una **interfaccia web di tipo HTTP/XML-RPC**.
+L'interfaccia HTTP/XML-RPC permette il controllo remoto dei processi, anche attraverso comunicazione di tipo JSON.
 
 Questa che segue è la procedura di installazione e configurazione del Supervisor sulla Raspberry Pi per il progetto del Braccio Robotico Matera.
 
@@ -27,3 +28,29 @@ Per questa configurazione viene utilizzata la directory **/etc**. Per creare la 
 $ echo_supervisord_conf > supervisord.conf
 $ sudo mv supervisord.conf /etc
 ```
+
+In questa sezione verranno descritte le sole configurazioni rilevanti per il Braccio Robotico Matera.
+
+## Configurazione dell'interfaccia HTTP
+
+Per questo progetto viene utilizzata la modalità web server accessibile via browser.
+E' necessario configurare la seguente sezione:
+
+```
+[unix_http_server]
+;file=/tmp/supervisor.sock   ; the path to the socket file
+;chmod=0700                 ; socket file mode (default 0700)
+;chown=nobody:nogroup       ; socket file uid:gid owner
+;username=user              ; default is no username (open server)
+;password=123               ; default is no password (open server)
+
+;[inet_http_server]         ; inet (TCP) server disabled by default
+port=*:9090                 ; ip_address:port specifier, *:port for all iface
+username=fannyadm           ; default is no username (open server)
+password=<specifica passw>  ; default is no password (open server)
+```
+**Note**:
+* Commentare la prima riga "file=/tmp/supervisor.sock" con un ';'
+* Definire una buona password per la sezione [inet_https_server] nel caso si preveda di esporre supervisord all'internet pubblica.
+
+
