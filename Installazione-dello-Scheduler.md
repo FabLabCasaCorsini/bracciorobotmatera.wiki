@@ -88,5 +88,10 @@ fanny>
 
 Ciascun eseguibile controllato da Supervisor è un **Program** e avrà una sua sezione all'interno della file di configurazione supervisord.conf.
 
-Viene descritta nel seguito la configurazione per il **Downloader**.
+Viene descritta nel seguito la configurazione minimale per il **Downloader**.
 
+```
+[program:downloader]
+command=/opt/fanny/Downloader/downloader.py              
+autostart=true 
+```
