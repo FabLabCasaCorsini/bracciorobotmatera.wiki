@@ -1,7 +1,6 @@
 Lo Scheduler del sistema del Braccio Robotico è realizzato dalla [libreria Python Supervisor](http://supervisord.org/)
 
-Supervisor è uno strumento di gestione di processi ed attività come demoni (daemon) Linux che permette l'avvio, l'arresto, il monitoraggio dello stato e la schedulazione. Supervisor può essere controllato sia **da riga di comando** sulla console Linux, sia attraverso una **interfaccia web di tipo HTTP/XML-RPC**.
-L'interfaccia HTTP/XML-RPC permette il controllo remoto dei processi, anche attraverso comunicazione di tipo JSON.
+Supervisor è uno strumento di gestione di processi ed attività come demoni (daemon) Linux che permette l'avvio, l'arresto, il monitoraggio dello stato e la schedulazione. Supervisor può essere controllato sia **da riga di comando** sulla console Linux, sia attraverso una **interfaccia HTTP/XML-RPC**. L'interfaccia HTTP/XML-RPC permette il controllo remoto dei processi.
 
 Questa che segue è la procedura di installazione e configurazione del Supervisor sulla Raspberry Pi per il progetto del Braccio Robotico Matera.
 
@@ -31,26 +30,26 @@ $ sudo mv supervisord.conf /etc
 
 In questa sezione verranno descritte le sole configurazioni rilevanti per il Braccio Robotico Matera.
 
-## Configurazione dell'interfaccia HTTP
+## Configurazione dell'interfaccia HTTP/XML-RPC
 
-Per questo progetto viene utilizzata la modalità web server accessibile via browser.
-E' necessario configurare la seguente sezione:
+Per questo progetto viene utilizzata la modalità accessibile da internet.
+E' necessario configurare le seguenti sezioni:
 
 ```
-[unix_http_server]
+;[unix_http_server]
 ;file=/tmp/supervisor.sock   ; the path to the socket file
 ;chmod=0700                 ; socket file mode (default 0700)
 ;chown=nobody:nogroup       ; socket file uid:gid owner
 ;username=user              ; default is no username (open server)
 ;password=123               ; default is no password (open server)
 
-;[inet_http_server]         ; inet (TCP) server disabled by default
+[inet_http_server]         ; inet (TCP) server disabled by default
 port=*:9090                 ; ip_address:port specifier, *:port for all iface
 username=fannyadm           ; default is no username (open server)
 password=<specifica passw>  ; default is no password (open server)
 ```
 **Note**:
-* Commentare la prima riga "file=/tmp/supervisor.sock" con un ';'
+* Commentare TUTTA la sezione [unix_http_server] con ';'
 * Definire una buona password per la sezione [inet_https_server] nel caso si preveda di esporre supervisord all'internet pubblica.
 
 ## Configurazione di supervisorctl
@@ -68,3 +67,19 @@ history_file=~/.sc_history  ; use readline history if available
 **Note**:
 * Commentare la prima riga "serverurl=unix:///tmp/supervisor.sock" con un ';'
 * username e password sono le stesse definite nella sezione [inet_https_server].
+
+A questo punto la configurazione MINIMA di supervisor è pronta. 
+Eseguendo supervisorctl si dovrebbe avere il prompt 'fanny> ' ed eseguire i comando 'help':
+
+```
+$ supervisorctl
+fanny> help
+
+default commands (type help <topic>):
+=====================================
+add    exit      open  reload  restart   start   tail   
+avail  fg        pid   remove  shutdown  status  update 
+clear  maintail  quit  reread  signal    stop    version
+
+fanny>
+```
