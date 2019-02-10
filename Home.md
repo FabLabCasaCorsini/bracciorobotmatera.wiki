@@ -18,6 +18,7 @@ Per far ciò si utilizza la [[Debian Raspberry Desktop]]
 ### Componenti Software
 Componenti sviluppati per la scheda Raspberry:
 * Downloader  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/Downloader) )
+ * Procedura installazione del Supervisore
 * Scheduler  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/scheduler) )
 
 ### Strumenti Software
