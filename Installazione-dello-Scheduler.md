@@ -53,4 +53,18 @@ password=<specifica passw>  ; default is no password (open server)
 * Commentare la prima riga "file=/tmp/supervisor.sock" con un ';'
 * Definire una buona password per la sezione [inet_https_server] nel caso si preveda di esporre supervisord all'internet pubblica.
 
+## Configurazione di supervisorctl
 
+```
+[supervisorctl]
+;serverurl=unix:///tmp/supervisor.sock ; use a unix:// URL  for a unix socket
+serverurl=http://localhost:9090 ; use an http:// url to specify an inet socket
+username=fannyadm              ; should be same as in [*_http_server] if set
+password=<specifica passw>     ; should be same as in [*_http_server] if set
+prompt=fanny         ; cmd line prompt (default "supervisor")
+history_file=~/.sc_history  ; use readline history if available
+```
+
+**Note**:
+* Commentare la prima riga "serverurl=unix:///tmp/supervisor.sock" con un ';'
+* username e password sono le stesse definite nella sezione [inet_https_server].
