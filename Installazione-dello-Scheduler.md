@@ -1,0 +1,1 @@
+Lo Scheduler del sistema del Braccio Robotico è realizzato dalla [libreria Python Supervisor] (https://pypi.org/project/supervisor/)
