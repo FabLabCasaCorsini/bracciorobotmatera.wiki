@@ -1,5 +1,7 @@
 Lo Scheduler del sistema del Braccio Robotico è realizzato dalla [libreria Python Supervisor](http://supervisord.org/)
 
+Supervisor è uno strumento di gestione di processi ed attività come demoni (daemon) Linux che permette l'avvio, l'arresto, il monitoraggio dello stato e la schedulazione. Supervisor può essere controllato sia **da riga di comando** sulla console Linux, sia attraverso una **interfaccia web di tipo HTTP**.
+
 Questa che segue è la procedura di installazione e configurazione del Supervisor sulla Raspberry Pi per il progetto del Braccio Robotico Matera.
 
 # Installazione
@@ -18,4 +20,10 @@ Supervisor è uno strumento completo di gestione dei processi e delle attività.
 
 **Nota**: In tutto quello che segue, si assume che tutti i componenti di controllo del Braccio Robotico saranno installati sotto la directory **/opt/fanny**. Se verrà scelta una directory diversa, la configurazione dovrà essere allineata corrispondentemente.
 
-La configurazione di Supervisor è contenuta in un file chiamato **supervisord.conf**. 
+La configurazione di Supervisor è contenuta in un file chiamato **supervisord.conf**.  Dovendo Supervisor partire come servizio di Linux e quindi in maniera non interattiva, è necessario posizionare questo file in una locazione standard.
+Per questa configurazione viene utilizzata la directory **/etc**. Per creare la prima versione standard del file supervisord.conf, eseguire il comando seguente in una directory su cui si hanno diritti di scrittura:
+
+```
+$ echo_supervisord_conf > supervisord.conf
+$ sudo mv supervisord.conf /etc
+```
