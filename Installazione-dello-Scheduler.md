@@ -95,3 +95,15 @@ Viene descritta nel seguito la configurazione minimale per il **Downloader**.
 command=/opt/fanny/Downloader/downloader.py              
 autostart=true 
 ```
+
+Con questa configurazione, il Downloader parte automaticamente all'avvio di Supervisord e può essere controllato da Supervisorctl come ad esempio:
+
+```
+$ supervisorctl 
+downloader                       RUNNING   pid 19908, uptime 0:03:08
+fanny> status
+downloader                       RUNNING   pid 19908, uptime 0:03:14
+fanny> stop downloader
+downloader: stopped
+fanny> 
+```
