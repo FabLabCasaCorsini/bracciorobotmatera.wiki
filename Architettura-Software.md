@@ -13,7 +13,7 @@ I file possono arrivare da due fonti:
 * Generati dall'**App Android** 
 * Disegni caricati manualmente dopo conversione in GCode (disegni forniti offline)
 
-L'**App Android** permette di disegnare direttamente sullo schermo e di trasferire i disegni al sistema. Viene utilizzato Google Drive come mezzo di trasferimento file, attraverso [le sue API](https://developers.google.com/drive/api/v3/reference/) in modalità [REST](https://it.wikipedia.org/wiki/Representational_State_Transfer).
+L'**App Android** permette di disegnare direttamente sullo schermo e di trasferire i disegni al sistema su di un server di appoggio con accesso HTTP
 
 I disegni offline invece sono caricati manualmente attraverso secure shell (SCP).
 
