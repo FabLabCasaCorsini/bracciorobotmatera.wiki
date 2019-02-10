@@ -83,3 +83,10 @@ clear  maintail  quit  reread  signal    stop    version
 
 fanny>
 ```
+
+## Configurazione dei processi del Braccio Robotico Matera
+
+Ciascun eseguibile controllato da Supervisor è un **Program** e avrà una sua sezione all'interno della file di configurazione supervisord.conf.
+
+Viene descritta nel seguito la configurazione per il **Downloader**.
+
