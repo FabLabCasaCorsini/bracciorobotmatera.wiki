@@ -11,6 +11,8 @@ Questa è l'architettura generale del sistema disegnata nell'Open Fablab del 5 s
 
 [[Architettura Software]]
 
+[[Piano Software]]
+
 ### Ambiente di programmazione per Raspberry
 Per programmare e configurare i componenti software per la scheda Raspberry è possibile creare un ambiente di programmazione sul proprio PC anche senza avere con sé la Raspberry.
 Per far ciò si utilizza la [[Debian Raspberry Desktop]]
