@@ -7,6 +7,8 @@ Questa è l'architettura generale del sistema disegnata nell'Open Fablab del 5 s
 
 ## Sezione Hardware
 
+[[Scheda controllo Stepper con Arduino]]
+
 ## Sezione Software
 
 [[Architettura Software]]
@@ -28,10 +30,6 @@ Componenti sviluppati per la scheda Raspberry:
 
 Per testare GRBL con gli stepper abbiamo utilizzato Universal GCode Sender (UGS)
 [Github repo di UGS](https://github.com/winder/Universal-G-Code-Sender)
-
-## Altri oggetti prodotti
-[[Test Stepper con Arduino]]
-
 
 
  
