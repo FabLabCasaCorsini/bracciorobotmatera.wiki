@@ -35,13 +35,20 @@ Per questo motivo si configura l'indirizzo 192.168.0.10 all'interfaccia di rete 
 
 * Scommentare la sezione dell'IP statico e modificarla come segue:
 
-`# Example static IP configuration:`
-`interface eth0`
-`static ip_address=192.168.0.10/24`
-`static ip6_address=fd51:42f8:caae:d92e::ff/64`
-`static routers=192.168.0.2`
-`#static domain_name_servers=192.168.0.1 8.8.8.8 fd51:42f8:caae:d92e::1`
-`static domain_name_servers=192.168.0.2 8.8.8.8`
+`
+# Example static IP configuration:
+
+interface eth0
+
+static ip_address=192.168.0.10/24
+
+static ip6_address=fd51:42f8:caae:d92e::ff/64
+
+static routers=192.168.0.2
+
+static domain_name_servers=192.168.0.2 8.8.8.8
+
+`
 
 
 
