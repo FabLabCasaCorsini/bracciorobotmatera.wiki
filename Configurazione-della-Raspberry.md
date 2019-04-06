@@ -50,5 +50,22 @@ static domain_name_servers=192.168.0.2 8.8.8.8
 
 Così facendo, sarà possibile eventualmente connettere la Raspberry con un cavo Ethernet ad un PC avente indirizzo IP statico **192.168.0.2**
 
+**A questo punto è necessario riavviare la Raspberry Pi**
+
+La prossima connessione potrà avvenire tramite WiFi o tramite la connessione Ethernet configurate. Se viene usata la WiFi sarà necessario trovare l'indirizzo IP assegnato dal router wireless.
+Se non si ha accesso di amministratore al router wireless, l'indirizzo della Raspberry può essere ricercato da un'altro PC utilizzando un software di network scanning o, da Linux, con i conmadi:
+
+```
+$ ifconfig
+
+...
+
+$ arp -a
+
+...
+
+fanny (192.168.1.34) at b8:27:eb:aa:eb:32 [ether] on eno1
+```
+
 
 
