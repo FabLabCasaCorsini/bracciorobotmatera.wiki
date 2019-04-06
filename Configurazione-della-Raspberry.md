@@ -21,7 +21,7 @@ Questa è l'operazione preliminare a tutte le altre, che può essere effettuata 
 
 * selezionare la voce "2 Network Options"
 * Selezionare la voce "N2 Wi-fi" 
-* La mascherà richiederà l'SSID e la passkey per accedere alla WiFi.
+* La maschera richiederà l'SSID e la passkey per accedere alla WiFi.
 
 ## IP Statico per l'interfaccia Ethernet
 
@@ -93,6 +93,33 @@ Nmap done: 256 IP addresses (6 hosts up) scanned in 15.71 seconds
 ```
 
 L'indirizzo 192.168.1.1 è quello della sottorete della WiFi.
+
+## Cambiare l'hostname della Raspberry
+
+Per meglio riconoscere la scheda, si può assegnare un hostname specifico, ad esempio 'Fanny'.
+
+* Aprire una console di comando
+* Lanciare l'utility raspi-config
+
+`$ sudo raspi-config`
+
+* selezionare la voce "2 Network Options"
+* Selezionare la voce "N1 Hostname" 
+* La maschera richiederà di inserire il nuovo hostname da assegnare.
+
+## Cambiare la password di Pi
+
+In previsione di utilizzare Fanny in maniera remota via Internet, è raccomandabile cambiare la password dell'account 'pi'.
+
+* Aprire una console di comando
+* Lanciare l'utility raspi-config
+
+`$ sudo raspi-config`
+
+* Selezionare la voce "1 Change User Password"
+* Apparirà il prompt di Raspbian chiedendo di immettere la nuova password
+
+**Annotare la nuova password in un posto sicuro**. In caso di smarrimento della password sarà necessario utilizzare monitor, tastiera e mouse per poter riaccedere alla Raspberry
 
 
 
