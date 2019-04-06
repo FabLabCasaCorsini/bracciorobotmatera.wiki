@@ -52,6 +52,8 @@ Così facendo, sarà possibile eventualmente connettere la Raspberry con un cavo
 
 **A questo punto è necessario riavviare la Raspberry Pi**
 
+## Come trovare l'indirizzo IP della Raspberry
+
 La prossima connessione potrà avvenire tramite WiFi o tramite la connessione Ethernet configurate. Se viene usata la WiFi sarà necessario trovare l'indirizzo IP assegnato dal router wireless.
 Se non si ha accesso di amministratore al router wireless, l'indirizzo della Raspberry può essere ricercato da un'altro PC utilizzando un software di network scanning o, da Linux, con i conmadi:
 
