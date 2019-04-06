@@ -67,5 +67,31 @@ $ arp -a
 fanny (192.168.1.34) at b8:27:eb:aa:eb:32 [ether] on eno1
 ```
 
+Se il comando arp -a non dovesse elencare la Raspberry, si può utilizzare il comando
+
+```
+
+$ nmap -sP 192.168.1.1/24
+
+Starting Nmap 7.01 ( https://nmap.org ) at 2019-04-06 13:17 CEST
+Nmap scan report for 192.168.1.1
+Host is up (0.050s latency).
+Nmap scan report for TL-WA850RE (192.168.1.2)
+Host is up (0.0021s latency).
+Nmap scan report for alberto-dell (192.168.1.4)
+Host is up (0.00020s latency).
+Nmap scan report for fanny (192.168.1.34)
+Host is up (0.0078s latency).
+Nmap scan report for alberto-dell (192.168.1.35)
+Host is up (0.00036s latency).
+Nmap scan report for android-e092a7d6924d9afc (192.168.1.102)
+Host is up (0.095s latency).
+Nmap done: 256 IP addresses (6 hosts up) scanned in 15.71 seconds
+
+```
+
+L'indirizzo 192.168.1.1 è quello della sottorete della WiFi.
+
+
 
 
