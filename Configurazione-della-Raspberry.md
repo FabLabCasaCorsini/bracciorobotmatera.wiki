@@ -6,7 +6,9 @@ Questa è l'operazione preliminare a tutte le altre, che può essere effettuata 
 
 * Aprire una console di comando
 * Lanciare l'utility raspi-config
+
 `$ sudo raspi-config`
+
 * selezionare la voce "5 Interfacing Options"
 * Selezionare la voce "P2 SSH" e selezionare l'opzione "Enable"
 
@@ -14,11 +16,12 @@ Questa è l'operazione preliminare a tutte le altre, che può essere effettuata 
 
 * Aprire una console di comando
 * Lanciare l'utility raspi-config
-$ sudo raspi-config
+
+`$ sudo raspi-config`
+
 * selezionare la voce "2 Network Options"
 * Selezionare la voce "N2 Wi-fi" 
 * La mascherà richiederà l'SSID e la passkey per accedere alla WiFi.
-* Configurare la WiFi disponibile. 
 
 Questa configurazione andrà modificata ogni volta che si cambia rete wireless.
 E' possibile modificarla senza collegare monitor, mouse e tastiera connettendosi alla Raspberry Pi con un cavo ethernet.
