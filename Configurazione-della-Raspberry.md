@@ -6,7 +6,7 @@ Questa è l'operazione preliminare a tutte le altre, che può essere effettuata 
 
 * Aprire una console di comando
 * Lanciare l'utility raspi-config
-$ sudo raspi-config
+`$ sudo raspi-config`
 * selezionare la voce "5 Interfacing Options"
 * Selezionare la voce "P2 SSH" e selezionare l'opzione "Enable"
 
