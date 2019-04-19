@@ -46,6 +46,8 @@ static ip6_address=fd51:42f8:caae:d92e::ff/64
 static routers=192.168.0.2
 
 static domain_name_servers=192.168.0.2 8.8.8.8
+
+nogateway
 ```
 
 Così facendo, sarà possibile eventualmente connettere la Raspberry con un cavo Ethernet ad un PC avente indirizzo IP statico **192.168.0.2**
