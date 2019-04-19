@@ -27,7 +27,7 @@ Per l'applicazione del Braccio Robotico è necessario configurare opportunamente
 ### Componenti Software
 Componenti sviluppati per la scheda Raspberry:
 * Scheduler  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/scheduler) )
-  * Procedura di [[installazione dello scheduler]] (Supervisor)
+  * Procedura di [[installazione del Supervisor]]
 * Downloader  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/Downloader) )
 
 ### Strumenti Software
