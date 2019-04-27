@@ -129,14 +129,11 @@ Inizialmente la versione di default di Python è la versione 2.7.x
 Per avere Python 3.x come interprete di default eseguire i comandi:
 
 ```
-$ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10`
+$ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.5 10`
 update-alternatives: viene usato /usr/bin/python3 per fornire /usr/bin/python (python) in modalità automatica`
 ```
 
 Se vengono aggiunte altre versioni di Python, è possibile scegliere la vesrione da usare con il comando:
 
 `$ sudo update-alternatives --config python`
-
-
-
 
