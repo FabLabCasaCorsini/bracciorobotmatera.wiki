@@ -104,9 +104,6 @@ ExecReload=/usr/bin/supervisorctl $OPTIONS reload
 KillMode=process
 Restart=on-failure
 RestartSec=45s
-
-[Install]
-WantedBy=multi-user.target
 ```
 
 ## Configurazione dei processi del Braccio Robotico Matera
