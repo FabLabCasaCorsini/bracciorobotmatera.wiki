@@ -7,7 +7,7 @@ L'architettura iniziale è stata disegnata nell'Open Fablab del 5 settembre 2018
 
 ## Sezione Hardware
 
-[[Scheda controllo Stepper con Arduino]]
+[[Scheda controllo stepper con Arduino]]
 
 [[Connessioni banco relé ruote]]
 
