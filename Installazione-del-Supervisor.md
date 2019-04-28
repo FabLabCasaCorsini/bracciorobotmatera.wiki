@@ -68,11 +68,14 @@ history_file=~/.sc_history  ; use readline history if available
 * Commentare la prima riga "serverurl=unix:///tmp/supervisor.sock" con un ';'
 * username e password sono le stesse definite nella sezione [inet_https_server].
 
-A questo punto la configurazione MINIMA di supervisor è pronta. 
-Eseguendo supervisorctl si dovrebbe avere il prompt 'fanny> ' ed eseguire i comando 'help':
+L'utente "pi" può invocare supervisorctl con l'alias **fannyctl**.
+
+A questo punto la configurazione MINIMA di supervisor è pronta.
+ 
+Eseguendo fannyctl si dovrebbe avere il prompt 'fanny> ' ed eseguire i comando 'help':
 
 ```
-$ supervisorctl
+$ fannyctl
 fanny> help
 
 default commands (type help <topic>):
