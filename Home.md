@@ -3,7 +3,7 @@
 ## Architettura Generale
 L'architettura iniziale è stata disegnata nell'Open Fablab del 5 settembre 2018. Lo schema sottostante è la versione finale del sistema.
 
-<img src="https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/docs/images/Arch.jpg" width=500>
+<img src="https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/docs/images/Arch.png" width=500>
 
 ## Sezione Hardware
 
