@@ -66,6 +66,7 @@ I log file dei processi di Fanny sono
 Si può accedere direttamente alla stampa a video delle ultime linee dei log con:
 
 `$ wlogd`   per il Downloader
+
 `$ wlogm`   per il MoveMaker
 
 
