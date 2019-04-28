@@ -69,4 +69,7 @@ Si può accedere direttamente alla stampa a video delle ultime linee dei log con
 
 `$ wlogm`   per il MoveMaker
 
+Per arrestare correttamente tutti i processi ed il Supervisor insieme, si può dare il comando
+
+`$ fannyctl shutdown`
 
