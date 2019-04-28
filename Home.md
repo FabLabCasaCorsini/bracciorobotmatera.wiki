@@ -26,15 +26,13 @@ Per l'applicazione del Braccio Robotico è necessario configurare opportunamente
 
 ### Componenti Software
 Componenti sviluppati per la scheda Raspberry:
-* Scheduler  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/scheduler) )
+* Supervisor  ( [repo di configurazione](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/supervisor) )
   * Procedura di [[installazione del Supervisor]]
 * Downloader  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/Downloader) )
+* MoveMaker  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/movemaker) )
 
 ### Strumenti Software
 [[GRBL]]
 
 Per testare GRBL con gli stepper abbiamo utilizzato Universal GCode Sender (UGS)
 [Github repo di UGS](https://github.com/winder/Universal-G-Code-Sender)
-
-
- 
