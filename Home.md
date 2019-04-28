@@ -33,6 +33,8 @@ Componenti sviluppati per la scheda Raspberry:
 * MoveMaker  ( [Codice nel repo](https://github.com/FabLabCasaCorsini/bracciorobotmatera/tree/master/source/raspberry/movemaker) )
 
 ### Strumenti Software
+[[Comandi di Controllo]] dei processi software
+
 [[GRBL]]
 
 Per testare GRBL con gli stepper abbiamo utilizzato Universal GCode Sender (UGS)
