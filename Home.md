@@ -15,7 +15,6 @@ L'architettura iniziale è stata disegnata nell'Open Fablab del 5 settembre 2018
 
 [[Piano Software]]
 
-### Ambiente di programmazione per Raspberry
 Per programmare e configurare i componenti software per la scheda Raspberry senza avere fisicamente la Raspberry a disposizione, è possibile creare un ambiente di programmazione sul proprio PC .
 Per far ciò può utilizzare la [[Debian Raspberry Desktop]]
 
