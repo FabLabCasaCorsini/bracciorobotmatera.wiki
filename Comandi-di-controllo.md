@@ -59,7 +59,11 @@ Per avviare un processo: `$ fannyctl start <nome_processo>`
 
 Per conoscere lo stato dei processi: `$ fannyctl status`
 
- 
+I log file dei processi di Fanny sono `/opt/fanny/Downloader/downloader.log` e `/opt/fanny/Downloader/downloader.log`
 
+Si può accedere direttamente alla stampa a video delle ultime linee dei log con:
+
+`$ wlogd`   per il Downloader
+`$ wlogm`   per il MoveMaker
 
 
