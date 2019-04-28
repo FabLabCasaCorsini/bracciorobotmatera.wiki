@@ -84,27 +84,14 @@ clear  maintail  quit  reread  signal    stop    version
 fanny>
 ```
 
-## Avvio automatico di Supervisor come servizio
+## Avvio automatico di Supervisor all'avvio della Raspberry
 
-E' necessario che Supervisor si avvii automaticamente all'avvio della Raspberry. Per far ciò è possibile configurare supervisord come servizio nel contesto Systemd di Lunux.
+E' necessario che Supervisor si avvii automaticamente all'avvio della Raspberry. Per far ciò è possibile configurare supervisord come servizio SysV di Linux.
 
-La configurazione avviene creando il file **supervisor.service** nella directory `/etc/systemd/system` con il seguente contenuto:
+La configurazione avviene aggiungendo il file **supervisor** nella directory `/etc/systemd/system`.
 
-```
-# supervisord service for systemd
+Il [file di avvio del servizio SysV](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/source/raspberry/supervisor/supervisor) è nel repository.
 
-[Unit]
-Description=Supervisor daemon
-
-[Service]
-Type=forking
-ExecStart=/usr/bin/supervisord
-ExecStop=/usr/bin/supervisorctl $OPTIONS shutdown
-ExecReload=/usr/bin/supervisorctl $OPTIONS reload
-KillMode=process
-Restart=on-failure
-RestartSec=45s
-```
 
 ## Configurazione dei processi del Braccio Robotico Matera
 
