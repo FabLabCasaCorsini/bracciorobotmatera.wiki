@@ -29,6 +29,7 @@ apr 28 00:13:54 fanny systemd[1]: Starting LSB: Start/stop supervisor...``
 apr 28 00:13:59 fanny supervisor[376]: Starting supervisor:  ERROR.``
 apr 28 00:13:59 fanny systemd[1]: Started LSB: Start/stop supervisor.``
 ```
+(Nota: il messaggio "_fanny supervisor[376]: Starting supervisor:  ERROR._" può essere ignorato)
 
 Il Supervisor dovrebbe essere avviato automaticamente all'avvio della Raspberry. Se ciò non fosse, si può tentare il riavvio con il comando:
 
