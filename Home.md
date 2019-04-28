@@ -16,8 +16,8 @@ Questa è l'architettura generale del sistema disegnata nell'Open Fablab del 5 s
 [[Piano Software]]
 
 ### Ambiente di programmazione per Raspberry
-Per programmare e configurare i componenti software per la scheda Raspberry è possibile creare un ambiente di programmazione sul proprio PC anche senza avere con sé la Raspberry.
-Per far ciò si utilizza la [[Debian Raspberry Desktop]]
+Per programmare e configurare i componenti software per la scheda Raspberry senza avere fisicamente la Raspberry a disposizione, è possibile creare un ambiente di programmazione sul proprio PC .
+Per far ciò può utilizzare la [[Debian Raspberry Desktop]]
 
 ### Configurazione della Raspberry
 Per l'applicazione del Braccio Robotico è necessario configurare opportunamente la Raspberry per attivare i servizi necessari al controllo remoto
