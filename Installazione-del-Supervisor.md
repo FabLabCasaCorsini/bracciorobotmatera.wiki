@@ -95,6 +95,23 @@ La configurazione avviene aggiungendo il file **supervisor** nella directory `/e
 
 Il [file di avvio del servizio SysV](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/source/raspberry/supervisor/supervisor) è nel repository.
 
+L'utente "pi" può verificare lo stato del servizio supervisor con l'alias **superstatus**:
+
+```
+$ superstatus
+● supervisor.service - LSB: Start/stop supervisor
+   Loaded: loaded (/etc/init.d/supervisor; generated; vendor preset: enabled)
+   Active: active (running) since Sun 2019-04-28 00:13:59 CEST; 12h ago
+     Docs: man:systemd-sysv-generator(8)
+   CGroup: /system.slice/supervisor.service
+           ├─529 /usr/bin/python /usr/local/bin/supervisord -c /etc/supervisord.conf
+           ├─562 python /opt/fanny/Downloader/downloader.py
+           └─563 python /opt/fanny/movemaker/movemaker.py
+
+apr 28 00:13:54 fanny systemd[1]: Starting LSB: Start/stop supervisor...
+apr 28 00:13:59 fanny supervisor[376]: Starting supervisor:  ERROR.
+apr 28 00:13:59 fanny systemd[1]: Started LSB: Start/stop supervisor.
+```
 
 ## Configurazione dei processi del Braccio Robotico Matera
 
