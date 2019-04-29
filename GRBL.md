@@ -1,7 +1,7 @@
 [Wiki di GRBL (Github)](https://github.com/grbl/grbl/wiki)
 
-## Note installazione e test
-* E' stato necessario aggiungere un file "library.properties" per farlo accettare come libreria dalla IDE di Arduino
+## Integrazione con Arduino IDE
+E' stato necessario aggiungere un file "library.properties" per farlo accettare come libreria dalla IDE di Arduino
 
 [Pagina di how to di GRBL](https://github.com/grbl/grbl/wiki/Using-Grbl) 
 
