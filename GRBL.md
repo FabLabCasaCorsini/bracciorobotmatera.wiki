@@ -28,6 +28,7 @@ $23=3
 Per X e Y:
 
 $130=90
+
 $131=100
 
 ## Configurazione fine corsa NC
