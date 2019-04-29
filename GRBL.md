@@ -5,7 +5,13 @@ E' stato necessario aggiungere un file "library.properties" per farlo accettare 
 
 [Pagina di how to di GRBL](https://github.com/grbl/grbl/wiki/Using-Grbl) 
 
-## Orientazione del moto e dell'Auto Home
+## Orientazione del moto 
+
+* Settaggi di GRBL per la direzione del moto
+
+$3=3
+
+## Orientazione dell'Auto Home
 
 Sono state effettuate le seguenti modifiche:
 
@@ -18,7 +24,12 @@ Sono state effettuate le seguenti modifiche:
 
 $23=3
 
-* Settaggi di GRBL per la direzione del moto
+## Massimo travel 
+Per X e Y:
 
-$3=3
+$130=90
+$131=100
 
+## Configurazione fine corsa NC
+
+$5=1
