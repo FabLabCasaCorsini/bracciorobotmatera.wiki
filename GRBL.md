@@ -39,6 +39,10 @@ $5=1
 
 Ridefinizione del punto 0,0 : `'G10 P0 L20 X0 Y0 Z0<new_line>'`
 
+Coordinate assolute in mm: `'G90 G21'`
+
+Generico movimento: `'G0Z<z>X<x>Y<y>F10'`
+
 Soft reset: ASCII 24
 
 Unlock: `'$X'`
