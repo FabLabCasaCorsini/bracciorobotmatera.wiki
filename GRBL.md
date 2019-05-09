@@ -24,13 +24,23 @@ $3=3
 
 $23=3
 
-## Massimo travel 
+### Massimo travel 
 Per X e Y:
 
 $130=90
 
 $131=100
 
-## Configurazione per fine corsa NC
+### Configurazione per fine corsa NC
 
 $5=1
+
+## Comandi utilizzati nel software
+
+Ridefinizione del punto 0,0 : `'G10 P0 L20 X0 Y0 Z0<new_line>'`
+
+Soft reset: ASCII 24
+
+Unlock: `'$X'`
+
+Home: `'$H'`
