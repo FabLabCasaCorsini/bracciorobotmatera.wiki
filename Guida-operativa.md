@@ -9,10 +9,15 @@ Per avviare Fanny è sufficiente collegare la presa alla rete elettrica 220V. Al
 
 ## Funzionamento generale
 Fanny è, in estrema sintesi, un esecutore di file GCODE, similmente a cosa accade per una CNC o una stampante 3D.
-La sintassi dei GCODE è quella della libreria [[GRBL]] di Arduino.
+La sintassi dei GCODE è quella della versione 0.9j della libreria [[GRBL]] di Arduino.
 
-Durante il funzionamento normale, Fanny esegue due serie di disegni:
-* Disegni installati: 
+Nel seguito, tutte le directory si intendono quelle presenti nel file system della Raspberry Pi. 
+
+Durante il funzionamento normale, Fanny esegue due serie di disegni (files GCODE)
+* **Disegni fissi**: sono disegni installati stabilmente sulla Raspberry nella directory `/opt/fanny/Drawings/staged`
+* **Disegni scaricati**: sono disegni realizzati tramite l'App Android di Fanny e scaricati automaticamente da un **Server Dei Disegni** dentro alla directory `/opt/fanny/Drawings/downloads`.
+
+I disegni scaricati hanno la priorità su quelli fissi. Una volta eseguiti, i disegni scaricati vengono spostati nella directory `/opt/fanny/Drawings/archive`. Quando la directory `/opt/fanny/Drawings/downloads` è completamente vuota, Fanny riprende ad eseguire i disegni fissi.
 
 Il controllo del robot Fanny avviene attraverso programmi Python installati sulla Raspberry Pi.
 I programmi principali di controllo sono due:
