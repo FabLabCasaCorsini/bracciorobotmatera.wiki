@@ -28,5 +28,7 @@ Il Downloader si occupa di scaricare i disegni dal Server dei Disegni nella dire
 
 ## Accesso alla Raspberry di Fanny
 
-Per accedere all'ambiente Linux Raspbian della Raspberry di Fanny occorre scoprire l'indirizzo IP di della sua interfaccia wireless ed utilizzare un **client SSH**. 
+Per accedere all'ambiente Linux Raspbian della Raspberry di Fanny occorre scoprire l'indirizzo IP di della sua interfaccia wireless ed utilizzare un **client SSH**.
+
+Nel wiki si può trovare un [modo per scoprire l'indirizzo IP di Fanny](https://github.com/FabLabCasaCorsini/bracciorobotmatera/wiki/Configurazione-della-Raspberry#come-trovare-lindirizzo-ip-della-raspberry)
 
