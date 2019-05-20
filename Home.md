@@ -1,5 +1,7 @@
 # BraccioRobotMatera - Wiki
 
+[[Guida operativa]]
+
 ## Architettura Generale
 L'architettura iniziale è stata disegnata nell'Open Fablab del 5 settembre 2018. Lo schema sottostante è la versione finale del sistema.
 
