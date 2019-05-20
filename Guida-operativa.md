@@ -38,5 +38,6 @@ Nel wiki si può trovare un [modo per scoprire l'indirizzo IP di Fanny](https://
 
 L'username per accedere è "pi". La password è stata modificata rispetto al default. Per avere la password contattare il Team di Casa Corsini.
 
+Dopo l'accesso alla Raspberry, è possibile utilizzare i comandi di controllo come descritto nella [pagina wiki dei comandi]
 
 
