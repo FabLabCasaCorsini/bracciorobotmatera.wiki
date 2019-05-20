@@ -21,8 +21,12 @@ I disegni scaricati hanno la priorità su quelli fissi. Una volta eseguiti, i di
 
 Il controllo del robot Fanny avviene attraverso programmi Python installati sulla Raspberry Pi.
 I programmi principali di controllo sono due:
-* Il Downlodader: installato nella directory `/opt/fanny/Downoloader`
+* Il Downlodader: installato nella directory `/opt/fanny/Downloader`
 * Il Movemaker: installato nella directory `/opt/fanny/movemaker`
 
+Il Downloader si occupa di scaricare i disegni dal Server dei Disegni nella directory dei downloads. Il Movemaker si occupa di trasferire il contenuto di ciascun file GCODE all'Arduino di controllo del braccio e della torcia led UV e di muovere le ruote di Fanny tra un disegno e l'altro.
 
+## Accesso alla Raspberry di Fanny
+
+Per accedere all'ambiente Linux Raspbian della Raspberry di Fanny occorre scoprire l'indirizzo IP di della sua interfaccia wireless ed utilizzare un **client SSH**. 
 
