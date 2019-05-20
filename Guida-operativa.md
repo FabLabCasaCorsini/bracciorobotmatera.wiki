@@ -7,6 +7,9 @@ La distanza è data dalla lunghezza del braccio di sostegno del cavo di alimenta
 ## Avviamento
 Per avviare Fanny è sufficiente collegare la presa alla rete elettrica 220V. All'accensione si avviano le schede di controllo, Raspberry Pi e i due Arduino, e i controller degli stepper.
 
+**Nota**: Alla prima accensione, Fanny si muoverà da sinistra a destra per effettuare il primo disegno. Dopo il primo disegno, Fanny memorizza la posizione dell'ultimo disegno in modo da spostarsi nella giusta direzione anche dopo lo spegnimento.  
+Se non si ha la sicurezza della direzione del moto di Fanny all'accensione si consiglia di posizionarla in una posizione centrale rispetto al pannello.
+
 ## Funzionamento generale
 Fanny è, in estrema sintesi, un esecutore di file GCODE, similmente a cosa accade per una CNC o una stampante 3D.
 La sintassi dei GCODE è quella della versione 0.9j della libreria [[GRBL]] di Arduino.
@@ -26,9 +29,13 @@ I programmi principali di controllo sono due:
 
 Il Downloader si occupa di scaricare i disegni dal Server dei Disegni nella directory dei downloads. Il Movemaker si occupa di trasferire il contenuto di ciascun file GCODE all'Arduino di controllo del braccio e della torcia led UV e di muovere le ruote di Fanny tra un disegno e l'altro.
 
-## Accesso alla Raspberry di Fanny
+## Accesso a Linux della Raspberry di Fanny
 
 Per accedere all'ambiente Linux Raspbian della Raspberry di Fanny occorre scoprire l'indirizzo IP di della sua interfaccia wireless ed utilizzare un **client SSH**.
 
-Nel wiki si può trovare un [modo per scoprire l'indirizzo IP di Fanny](https://github.com/FabLabCasaCorsini/bracciorobotmatera/wiki/Configurazione-della-Raspberry#come-trovare-lindirizzo-ip-della-raspberry)
+Nel wiki si può trovare un [modo per scoprire l'indirizzo IP di Fanny](https://github.com/FabLabCasaCorsini/bracciorobotmatera/wiki/Configurazione-della-Raspberry#come-trovare-lindirizzo-ip-della-raspberry).
+
+L'username per accedere è "pi". La password è stata modificata rispetto al default. Per avere la password contattare il Team di Casa Corsini.
+
+
 
