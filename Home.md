@@ -40,4 +40,3 @@ Componenti sviluppati per la scheda Raspberry:
 Per testare GRBL con gli stepper abbiamo utilizzato Universal GCode Sender (UGS)
 [Github repo di UGS](https://github.com/winder/Universal-G-Code-Sender)
 
-[[Guida operativa]]
