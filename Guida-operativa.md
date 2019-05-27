@@ -12,8 +12,12 @@ Dall'accensione, il primo disegno viene eseguito dopo un'attesa di 10 secondi.
 **Nota**: Alla prima accensione, Fanny si muoverà **da sinistra a destra** per effettuare il primo disegno. Dopo il primo disegno, Fanny memorizza la posizione dell'ultimo disegno in modo da spostarsi nella giusta direzione, anche dopo lo spegnimento e la riaccensione.  
 Se però non si ha la sicurezza della direzione del moto di Fanny all'accensione, si consiglia di posizionarla in una zona centrale rispetto al pannello.
 
+**Nota per lo spegnimento**: Fanny può essere spenta semplicemente togliendo l'alimentazione. Per alcune limitazioni nella versione attuale del programma, **si raccomanda di spegnere il robot mentre sta eseguendo un disegno** o comunque **quando è FERMO**. Evitare, per quanto possibile, di spegnerlo mentre si sposta da una posizione del pannello all'altra. Il motivo è per allineare la posizione salvata in memoria con la posizione fisica ed evitare che cerchi di andare oltre il pannello (non abbiamo purtroppo integrato ancora un fine-corsa)
+
 ## Funzionamento generale
 Fanny è, in estrema sintesi, un esecutore di file GCODE, con un funzionamento simile a quello di una CNC o una stampante 3D. La sintassi dei GCODE è quella della **versione 0.9j della libreria [[GRBL]]** di Arduino.
+
+Fanny esegue i disegni dei GCODE su tre posizioni del pannello fotosensibile. La posizione "A" è quella più a destra, seguono poi "B" e "C". Dopo aver disegnato in posizione "A", si muove in zona centrale sulla "B" e poi a destra sulla "C", per poi tornare indietro nuovamente in "A".
 
 Nel seguito, tutte le directory si intendono quelle presenti nel file system della Raspberry Pi. 
 
