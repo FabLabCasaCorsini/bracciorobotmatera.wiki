@@ -26,6 +26,10 @@ $3=3
 
 $23=3
 
+### Offeset di pull-off dopo l'homing
+
+$27=1
+
 ### Massimo travel 
 Per X e Y:
 
