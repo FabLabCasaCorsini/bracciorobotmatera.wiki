@@ -89,11 +89,15 @@ fanny>
 
 ## Avvio automatico di Supervisor all'avvio della Raspberry
 
-E' necessario che Supervisor si avvii automaticamente all'avvio della Raspberry. Per far ciò è possibile configurare supervisord come servizio SysV di Linux.
+E' necessario che Supervisor si avvii automaticamente all'avvio della Raspberry. Per far ciò è possibile configurare supervisord come servizio SystemD di Linux.
 
-La configurazione avviene aggiungendo il file **supervisor** nella directory `/etc/systemd/system`.
+La configurazione avviene aggiungendo il file **supervisor.service** nella directory `/etc/systemd/system`.
 
-Il [file di avvio del servizio SysV](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/source/raspberry/supervisor/supervisor) è nel repository.
+Il [file di avvio del servizio SysV](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/source/raspberry/supervisor/supervisor.service) è nel repository.
+
+Successivamente ricaricare i servizi di SystemD con:
+
+$ sudo systemctl daemon-reload
 
 L'utente "pi" può verificare lo stato del servizio supervisor con l'alias **superstatus**:
 
