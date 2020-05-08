@@ -93,7 +93,7 @@ E' necessario che Supervisor si avvii automaticamente all'avvio della Raspberry.
 
 La configurazione avviene aggiungendo il file **supervisor.service** nella directory `/etc/systemd/system`.
 
-Il [file di avvio del servizio SysV](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/source/raspberry/supervisor/supervisor.service) è nel repository.
+Il [file di avvio del servizio SystemD](https://github.com/FabLabCasaCorsini/bracciorobotmatera/blob/master/source/raspberry/supervisor/supervisor.service) è nel repository.
 
 Successivamente ricaricare i servizi di SystemD con:
 
